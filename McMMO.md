@@ -40,6 +40,12 @@ The following extensions have been added for McMMO in GriefDefender
 * Leaving a party will remove all trust to mcmmo party in all owned claims.  
 * Removing an ally will remove all trust to mcmmo ally in all owned claims.   
 
+To trust a party, use GD's `/trustgroup` command.  
+Ex.  
+`/trustgroup <partyname> <trust_type>`  
+`/trustgroup mmoparty builder`
+
+
 ## Debug
 
 All mcmmo flags will show up in GriefDefender's debug just like any other flag.
